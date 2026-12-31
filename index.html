@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miller Law Group: Content Mind Map</title>
+<meta name="claude:search" content="A radial mind map of Miller Law Group's web articles. Choose a hub and it appears as a large circle in the middle, with topic categories around it and each article as a circle on the outer ring. Published articles are pink and open the live page, and an expandable list shows every full title. Also called a hub and spoke diagram or content map.">
+<style>
+:root{color-scheme:light dark;--bg:#fafafa;--card:#fff;--ink:#1a1a1a;--ink2:#5f6368;--line:#d9d9d9;--edge:#8c8c8c;--pubfill:#f6b3d3;--pubedge:#c3347f;--schedfill:#ffffff;--pubtx:#1b2630;--pubrow:#fdeaf3;--link:#a31f62;--hub:#1b2630;--ring:#8ab8dc;--backfill:#f6f6f6;--cat:#d9eaf7;--catedge:#5f8fb8;--cattx:#1b2630;--chip:#f0f0f0}
+@media (prefers-color-scheme:dark){:root{--bg:#10171d;--card:#18222b;--ink:#f0f0f0;--ink2:#a0a8b0;--line:#33424f;--edge:#7a8591;--pubfill:#c2347f;--pubedge:#c2347f;--schedfill:#3a1b2c;--pubtx:#ffffff;--pubrow:#2e1a26;--link:#ff8cc6;--hub:#0b1117;--ring:#8ab8dc;--backfill:#18222b;--cat:#4d647a;--catedge:#4d647a;--cattx:#ffffff;--chip:#26323d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1320px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:24px;margin:0 0 6px;padding-bottom:8px;border-bottom:3px solid var(--pubedge);display:inline-block}
+.lede{color:var(--ink2);margin:0 0 16px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:inherit;font-size:14px;line-height:1.3;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 12px;cursor:pointer;max-width:300px}
+.tabs button small{display:block;color:var(--ink2);font-size:12px;margin-top:2px}
+.tabs button[aria-pressed=true]{background:var(--hub);color:#fff;border-color:var(--ring);box-shadow:inset 0 -3px 0 var(--pubedge)}
+.tabs button[aria-pressed=true] small{color:inherit;opacity:.75}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2);margin:0 0 10px}
+.legend i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:6px;vertical-align:-2px;border:2px solid}
+.sub{color:var(--ink2);font-size:14px;margin:0 0 6px}
+.scroll{padding:14px;overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+svg{display:block;width:100%;min-width:900px;height:auto;overflow:visible}
+.ln{stroke:var(--line);stroke-width:2;fill:none}
+.hubc{fill:var(--hub);stroke:var(--ring);stroke-width:4}
+.catc{fill:var(--cat);stroke:var(--catedge);stroke-width:1.5}
+.tx.c{fill:var(--cattx)}
+.sp.published{fill:var(--pubfill);stroke:var(--pubedge)}
+.sp.scheduled{fill:var(--schedfill);stroke:var(--pubedge);stroke-dasharray:5 4}
+.sp.backlog{fill:var(--backfill);stroke:var(--edge);stroke-width:1.5}
+.sp{stroke-width:2;vector-effect:non-scaling-stroke}
+.spk{outline:none}
+.spk:focus-visible .sp{stroke:var(--ink);stroke-width:3}
+.full{pointer-events:none}
+.tx{font-family:inherit;pointer-events:none}
+.tx.w{fill:#fff}
+.tx.published{fill:var(--pubtx)}
+.tx.scheduled{fill:var(--ink)}
+.tx.backlog{fill:var(--ink2)}
+a .sp{cursor:pointer;transition:filter .15s}
+a.spk:hover .sp{filter:brightness(1.1)}
+details{margin-top:22px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+summary{cursor:pointer;padding:12px 14px;font-weight:700}
+.fl{padding:0 14px 14px}
+.fl h3{font-size:15px;font-weight:500;margin:16px 0 4px;color:var(--cattx);background:var(--cat);padding:7px 12px;border-radius:4px}
+.fl h3.hubh{color:#fff;background:var(--hub);box-shadow:inset 0 -3px 0 var(--ring)}
+.fl h3 span{font-weight:400;opacity:.8}
+.fl ul{list-style:none;margin:0;padding:0}
+.fl li{padding:6px 0;border-top:1px solid var(--line);display:flex;gap:10px;align-items:baseline;font-size:15px}
+.fl li:first-child{border-top:0}
+.fl li .t{flex:1}
+.fl li.published a::after{content:" \2197";font-weight:700}
+.fl li.backlog .t,.fl li.backlog .m{color:var(--ink2)}
+.fl a{color:var(--link);font-weight:600;text-decoration:none}
+.fl a:hover{text-decoration:underline}
+.fl .m{font-size:13px;color:var(--ink2);white-space:nowrap}
+.nolink{font-size:12px;font-style:italic;color:var(--ink2)}
+footer{color:var(--ink2);font-size:13px;margin-top:26px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Miller Law Group: Content Mind Map</h1>
+<p class="lede">Pick a hub to see its topic categories and the articles under each. Pink circles are published and open the live page. Hover over any circle to enlarge it and read the full title.</p>
+<div class="tabs" id="tabs"></div>
+<div id="view"></div>
+<footer>Source: Miller Law Group Content Planning sheet, TA Web Content Planning tab. Published means a Publish Month before the current month. Links come from the sheet's URL column. Topic categories come from the Category column.</footer>
+</main>
+<script>
+const SNAPSHOT=[{"pillar": "1 - High Asset", "type": "Hub", "title": "Divorce for High Earners and Executives: What You Need to Know", "month": "July 2026", "url": "https://miller-law.com/divorce-resource-hub/high-asset-executive-divorce/", "id": 0, "cat": ""}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Dividing RSUs and Performance Shares in a New York Divorce: A Valuation Guide", "month": "July 2026", "url": "https://miller-law.com/divorce-resource-hub/high-asset-executive-divorce/what-happens-to-unvested-rsus-in-a-new-york-divorce/", "cat": "Equity & Executive Compensation", "id": 1}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "How Wall Street Bonuses Impact Spousal Maintenance and Alimony in NYC", "month": "September 2026", "url": "https://miller-law.com/divorce-resource-hub/high-asset-executive-divorce/wall-street-bonuses-spousal-maintenance-alimony-nyc/", "cat": "Income, Support & Taxes", "id": 2}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Executive Deferred Compensation Plans and the Majauskas Formula in NY", "month": "September 2026", "url": "https://miller-law.com/divorce-resource-hub/high-asset-executive-divorce/executive-deferred-compensation-majauskas-formula-ny/", "cat": "Equity & Executive Compensation", "id": 3}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Clawbacks, Carried Interest, and Venture Capital Assets in Family Law", "month": "November 2026", "url": "https://miller-law.com/divorce-resource-hub/high-asset-executive-divorce/clawbacks-carried-interest-divorce/", "cat": "Investments & Digital Assets", "id": 4}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "How Separate Property Becomes Commingled in High-Net-Worth Marriages", "month": "November 2026", "url": "https://miller-law.com/divorce-resource-hub/high-asset-executive-divorce/commingled-property-high-net-worth-marriage/", "cat": "Protecting & Tracing Assets", "id": 5}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Valuing and Allocating Stock Options During a Market Downturn", "month": "December 2026", "url": "", "cat": "Equity & Executive Compensation", "id": 6}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Protecting Pre-Marital Wealth Without a Prenup Under NY Equitable Distribution", "month": "December 2026", "url": "", "cat": "Protecting & Tracing Assets", "id": 7}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Co-Investing with an Ex: Managing Joint Private Equity Commitments Post-Divorce", "month": "December 2026", "url": "", "cat": "Investments & Digital Assets", "id": 8}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Tax Implications of Liquidating Large Investment Portfolios for Divorce Settlements", "month": "December 2026", "url": "", "cat": "Investments & Digital Assets", "id": 9}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "How Forex Accounts and Offshore Holdings Are Traced in Divorce Discovery", "month": "December 2026", "url": "", "cat": "Protecting & Tracing Assets", "id": 10}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Defining Corporate Perks as Income for Child Support Calculations", "month": "", "url": "", "cat": "Income, Support & Taxes", "id": 11}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "What Happens to Unvested Equity When a Spouse Leaves Their Corporate Role Mid-Divorce", "month": "", "url": "", "cat": "Equity & Executive Compensation", "id": 12}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Splitting Executive Pensions, SERPs, and Top-Hat Plans in New York", "month": "", "url": "", "cat": "Equity & Executive Compensation", "id": 13}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "How Crypto, NFTs, and Digital Wallets Are Discovered and Valued", "month": "", "url": "", "cat": "Investments & Digital Assets", "id": 14}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "The Role of Forensic Accounting in High-Asset Corporate Divorce", "month": "", "url": "", "cat": "Protecting & Tracing Assets", "id": 15}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Tax-Efficient Asset Transfers: Navigating IRC Section 1041", "month": "", "url": "", "cat": "Income, Support & Taxes", "id": 16}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Dividing Hedge Fund Carry and General Partner Co-Investments", "month": "", "url": "", "cat": "Investments & Digital Assets", "id": 17}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "How Phantom Income from Trusts and LLCs Impacts Alimony Obligations", "month": "", "url": "", "cat": "Income, Support & Taxes", "id": 18}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Severance Packages and Accelerated Vesting: Post-Separation Financial Realities", "month": "", "url": "", "cat": "Equity & Executive Compensation", "id": 19}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Protecting Intellectual Property, Patents, and Licensing Rights in a Divorce", "month": "", "url": "", "cat": "Protecting & Tracing Assets", "id": 20}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Managing Restricted Stock (RSA) vs. Restricted Stock Units (RSU) in Family Court", "month": "", "url": "", "cat": "Equity & Executive Compensation", "id": 21}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "High-Income Child Support Caps: Exceeding the NY Statutory Ceiling", "month": "", "url": "", "cat": "Income, Support & Taxes", "id": 22}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "How Courts Handle Retained Earnings in Closely Held Portfolios", "month": "", "url": "", "cat": "Protecting & Tracing Assets", "id": 23}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Capital Gains Pitfalls When Selling the Primary Luxury Marital Residence", "month": "", "url": "", "cat": "Income, Support & Taxes", "id": 24}, {"pillar": "1 - High Asset", "type": "Spoke", "title": "Clawing Back Marital Assets Dissipated on Affairs or Gambling", "month": "", "url": "", "cat": "Protecting & Tracing Assets", "id": 25}, {"pillar": "2 - Business Continuity", "type": "Hub", "title": "Protecting Your Livelihood: Divorce as a Business Owner", "month": "November 2026", "url": "https://miller-law.com/divorce-resource-hub/business-owner-divorce/", "id": 26, "cat": ""}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "The Double-Dipping Dilemma: Business Valuation vs. Spousal Support in New York", "month": "", "url": "", "cat": "Income, Support & Debt", "id": 27}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Protecting Your LLC or Startup From a Spouse's Equitable Distribution Claim", "month": "January 2027", "url": "", "cat": "Protecting Your Ownership", "id": 28}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Valuing a Professional Practice: Medical, Legal, and Accounting Firm Divorces", "month": "January 2027", "url": "", "cat": "Business Valuation", "id": 29}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "How Minority Shareholders and Closely Held Business Interests Are Valued", "month": "", "url": "", "cat": "Business Valuation", "id": 30}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Modifying Corporate Bylaws to Protect Your Company from Partner Divorces", "month": "", "url": "", "cat": "Protecting Your Ownership", "id": 31}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "What Happens When Both Spouses Own and Run the Same Business?", "month": "", "url": "", "cat": "Buyouts, Sales & Complex Assets", "id": 32}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Buying Out a Spouse's Share of a Family Business: Structuring the Payout", "month": "", "url": "", "cat": "Buyouts, Sales & Complex Assets", "id": 33}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "How Phantom Wealth in Corporate Tax Returns Distorts True Income", "month": "", "url": "", "cat": "Income, Support & Debt", "id": 34}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Using a Postnuptial Agreement to Safeguard a Growing Venture or Startup", "month": "", "url": "", "cat": "Protecting Your Ownership", "id": 35}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Commercial Real Estate Portfolios and Multi-Tiered LLC Asset Division", "month": "", "url": "", "cat": "Buyouts, Sales & Complex Assets", "id": 36}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "The Goodwill Factor: Personal vs. Enterprise Goodwill in Business Valuation", "month": "", "url": "", "cat": "Business Valuation", "id": 37}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "How Court-Appointed Neutral Valuators Differ from Party-Retained Experts", "month": "", "url": "", "cat": "Business Valuation", "id": 38}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Can a Court Force the Sale of a Private Business to Satisfy a Divorce Judgment?", "month": "", "url": "", "cat": "Buyouts, Sales & Complex Assets", "id": 39}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Protecting Franchise Ownership Rights During Family Law Proceedings", "month": "", "url": "", "cat": "Protecting Your Ownership", "id": 40}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Family Limited Partnerships (FLPs) and Their Vulnerability in Divorce", "month": "", "url": "", "cat": "Protecting Your Ownership", "id": 41}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "How to Handle Intercompany Loans and Commingled Business/Personal Funds", "month": "", "url": "", "cat": "Income, Support & Debt", "id": 42}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Managing Capital Calls on Venture Assets During a Pending Divorce", "month": "", "url": "", "cat": "Buyouts, Sales & Complex Assets", "id": 43}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "The Impact of a Divorce on Corporate Credit Lines and Personal Guarantees", "month": "", "url": "", "cat": "Income, Support & Debt", "id": 44}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Valuing Cash-Intensive Businesses: Auditing Discrepancies and Lifestyle Analysis", "month": "", "url": "", "cat": "Business Valuation", "id": 45}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Protecting Key Employees and Business Reputation During a Public Divorce", "month": "", "url": "", "cat": "Protecting Your Ownership", "id": 46}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "What Is the Date of Valuation for a Volatile High-Growth Tech Startup?", "month": "", "url": "", "cat": "Business Valuation", "id": 47}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Navigating Cross-Border Corporate Structures and Offshore Entities in Divorce", "month": "", "url": "", "cat": "Buyouts, Sales & Complex Assets", "id": 48}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Divorce Protections for Venture-Backed and Angel-Funded Founders", "month": "", "url": "", "cat": "Protecting Your Ownership", "id": 49}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "Restructuring Debt: Removing an Ex-Spouse from Corporate Obligations Post-Divorce", "month": "", "url": "", "cat": "Income, Support & Debt", "id": 50}, {"pillar": "2 - Business Continuity", "type": "Spoke", "title": "How Phantom Income Destroys Fair Alimony Negotiations and What to Do About It", "month": "", "url": "", "cat": "Income, Support & Debt", "id": 51}, {"pillar": "3 - Mediation", "type": "Hub", "title": "Mediation: What Collaborative Divorce Can Look Like", "month": "November 2026", "url": "https://miller-law.com/divorce-resource-hub/mediation-collaborative-law/", "id": 52, "cat": ""}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "How to Keep Your High-Net-Worth Divorce Completely Out of the Public Record", "month": "January 2027", "url": "", "cat": "Choosing Mediation", "id": 53}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "How to Suggest Mediation to an Angry, Adversarial, or Defensive Spouse", "month": "January 2027", "url": "", "cat": "Choosing Mediation", "id": 54}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "The Disqualification Clause: Why Collaborative Divorce Guarantees Good Faith", "month": "January 2027", "url": "", "cat": "The Collaborative Process", "id": 55}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Collaborative Divorce vs. Traditional Litigation: A Financial and Emotional Cost Analysis", "month": "", "url": "", "cat": "Choosing Mediation", "id": 56}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Can Mediation Work When There Is a Massive Financial Power Imbalance?", "month": "", "url": "", "cat": "Making It Work", "id": 57}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "The Role of the Neutral Financial Professional in Collaborative Divorce", "month": "", "url": "", "cat": "The Collaborative Process", "id": 58}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "How to Mediate Complex Assets Without Court-Ordered Discovery", "month": "", "url": "", "cat": "Agreements & Legal Questions", "id": 59}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "What Happens If Mediation Breaks Down? Transitioning Plans Safely", "month": "", "url": "", "cat": "Agreements & Legal Questions", "id": 60}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Negotiating Valid Prenuptial Agreements Through the Collaborative Law Framework", "month": "", "url": "", "cat": "Agreements & Legal Questions", "id": 61}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Is a Mediated Settlement Agreement Legally Binding Before the Final Decree?", "month": "", "url": "", "cat": "Agreements & Legal Questions", "id": 62}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Using a Neutral Child Specialist to Build Affluent Co-Parenting Plans", "month": "", "url": "", "cat": "The Collaborative Process", "id": 63}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "How High-Conflict Personalities Try to Weaponize or Sabotage Divorce Mediation", "month": "", "url": "", "cat": "Making It Work", "id": 64}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "The Executive's Guide to Mediation: Efficiency, Scheduling, and Privacy Advantages", "month": "", "url": "", "cat": "Choosing Mediation", "id": 65}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Mediating Divorce When One Party Lives Abroad or Out-of-State", "month": "", "url": "", "cat": "Making It Work", "id": 66}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "The Psychological Impact of Collaborative Divorce on Children of Affluent Families", "month": "", "url": "", "cat": "The Collaborative Process", "id": 67}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Advocacy Attorneys: Can You Have Your Own Lawyer During Mediation Sessions?", "month": "", "url": "", "cat": "The Collaborative Process", "id": 68}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "How to Prepare for Your First Divorce Mediation Session: A Checklist", "month": "", "url": "", "cat": "Making It Work", "id": 69}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Collaborative Divorce for High-Profile Figures, Executives, and Public Officials", "month": "", "url": "", "cat": "Choosing Mediation", "id": 70}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Overcoming Impasses: Tactical Strategies Used by Skilled Mediators", "month": "", "url": "", "cat": "Making It Work", "id": 71}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Can You Mediate If One Spouse Has Already Filed a Lawsuit in NY Court?", "month": "", "url": "", "cat": "Agreements & Legal Questions", "id": 72}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "How Neutral Appraisers Facilitate Asset Division in Collaborative Law", "month": "", "url": "", "cat": "The Collaborative Process", "id": 73}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "The True Cost of a Litigated Trial in Westchester County", "month": "", "url": "", "cat": "Choosing Mediation", "id": 74}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Keeping Corporate Secrets Safe: NDA Protections in Private Divorce Mediation", "month": "", "url": "", "cat": "Agreements & Legal Questions", "id": 75}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Why Mediation Fails: Common Pitfalls and How to Avoid Them", "month": "", "url": "", "cat": "Making It Work", "id": 76}, {"pillar": "3 - Mediation", "type": "Spoke", "title": "Mediating Premarital Agreements: Starting a Marriage with Collaborative Communication", "month": "", "url": "", "cat": "Agreements & Legal Questions", "id": 77}, {"pillar": "4 - Post-Divorce", "type": "Hub", "title": "Life After Divorce: Protecting Your Finances, Family, and Future", "month": "November 2026", "url": "https://miller-law.com/divorce-resource-hub/life-after-divorce-estate-planning/", "id": 78, "cat": ""}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Post-Divorce Estate Planning Checklist: Updating Wills, Trusts, and Proxies in NY", "month": "January 2027", "url": "", "cat": "Estate Planning & Trusts", "id": 79}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Funding Private School, Ivy League Tuition, and Elite Extracurriculars Post-Divorce", "month": "January 2027", "url": "", "cat": "Kids & Parenting", "id": 80}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Restructuring Family Trusts (ILITs, SLATs, and Revocable Trusts) After Divorce", "month": "", "url": "", "cat": "Estate Planning & Trusts", "id": 81}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Modifying Spousal Maintenance in NY After Corporate Downsizing or Retirement", "month": "", "url": "", "cat": "Support & Money", "id": 82}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Co-Parenting Realities for Affluent Families: Vacation Homes, Nannies, and Private Jets", "month": "", "url": "", "cat": "Kids & Parenting", "id": 83}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "How Cohabitation with a New Partner Affects Your Right to Receive Alimony", "month": "", "url": "", "cat": "Support & Money", "id": 84}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Protecting Your Children's Inheritance from Your Ex-Spouse's Future Partner", "month": "", "url": "", "cat": "Estate Planning & Trusts", "id": 85}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Enforcing the Divorce Decree: What to Do If Your Ex Refuses to Transfer Assets", "month": "", "url": "", "cat": "Property, Orders & Remarriage", "id": 86}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "International Relocation and Move-Away Laws for Joint Custody Parents in New York", "month": "", "url": "", "cat": "Kids & Parenting", "id": 87}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Modifying Child Support When a Business Owner's Revenue Suffers a Major Drop", "month": "", "url": "", "cat": "Support & Money", "id": 88}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Using Life Insurance to Secure Alimony and Child Support Obligations", "month": "", "url": "", "cat": "Support & Money", "id": 89}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Does Divorce Automatically Revoke Beneficiary Designations on 401(k)s and IRAs?", "month": "", "url": "", "cat": "Estate Planning & Trusts", "id": 90}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Grandparent Visitation Rights and Inheritances in the Wake of a Bitter Divorce", "month": "", "url": "", "cat": "Kids & Parenting", "id": 91}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Managing Real Estate When One Spouse Holds a Life Estate in the Marital Home", "month": "", "url": "", "cat": "Property, Orders & Remarriage", "id": 92}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Updating Corporate Ownership Registers and Removing Ex-Spouses from Board Seats", "month": "", "url": "", "cat": "Property, Orders & Remarriage", "id": 93}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Navigating Passport Applications and International Travel Consents for Minors", "month": "", "url": "", "cat": "Kids & Parenting", "id": 94}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "What Happens to a Pre-Existing Postnuptial Agreement Once You Divorce?", "month": "", "url": "", "cat": "Property, Orders & Remarriage", "id": 95}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Terminating Maintenance Early: Proving Economic Independence of an Ex-Spouse", "month": "", "url": "", "cat": "Support & Money", "id": 96}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "How Stepparent Adoptions and Estates Intersect with Previous Divorce Decrees", "month": "", "url": "", "cat": "Estate Planning & Trusts", "id": 97}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Enforcing Out-of-State Custody and Support Orders in New York Family Courts", "month": "", "url": "", "cat": "Property, Orders & Remarriage", "id": 98}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Tax Obligations on Past-Due Alimony and Child Support Recoveries", "month": "", "url": "", "cat": "Support & Money", "id": 99}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Setting Up Irrevocable Educational Trusts for Children During Divorce Proceedings", "month": "", "url": "", "cat": "Estate Planning & Trusts", "id": 100}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "What Happens to Family Club Memberships — Golf, Country, Yacht — in Asset Division?", "month": "", "url": "", "cat": "Property, Orders & Remarriage", "id": 101}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "How Health Insurance Coverage Changes for Spouses and Children Post-Divorce", "month": "", "url": "", "cat": "Kids & Parenting", "id": 102}, {"pillar": "4 - Post-Divorce", "type": "Spoke", "title": "Remarriage and Prenuptial Agreements: Protecting Assets for Round Two", "month": "", "url": "", "cat": "Property, Orders & Remarriage", "id": 103}, {"pillar": "5 - Grey Divorce", "type": "Hub", "title": "Grey Divorce: Divorcing Over 50", "month": "July 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/", "id": 104, "cat": ""}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Am I Legally Responsible for My Sick Spouse's Medical Debt If We Divorce in NY?", "month": "July 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/am-i-legally-responsible-for-my-sick-spouses-medical-debt-if-we-divorce-in-ny/", "cat": "Health & Insurance", "id": 105}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "How to Stop an Aggressive Spouse from Liquidating Retirement Accounts Before Filing", "month": "August 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/stop-spouse-liquidating-retirement-accounts-before-filing-ny/", "cat": "Retirement & Benefits", "id": 106}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Can My Ex-Spouse Sue for a Share of My Inheritance After 30 Years of Marriage?", "month": "August 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/ex-spouse-share-inheritance-after-long-marriage-ny/", "cat": "Property & Inheritance", "id": 107}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Keeping the Health Insurance: Legal Separation Instead of Divorce in New York?", "month": "August 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/legal-separation-vs-divorce-keep-health-insurance-ny/", "cat": "Health & Insurance", "id": 108}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "The No-Runway Rule: A Fair Property Split When You Can't Re-Earn It", "month": "August 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/no-runway-fair-property-split-grey-divorce-ny/", "cat": "Property & Inheritance", "id": 109}, {"pillar": "Other", "type": "Other", "title": "Lawyer of the Year Announcement", "month": "September 2026", "url": "", "id": 110, "cat": ""}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "What Happens to a Fully Funded Whole Life Insurance Policy in a Later-Life Divorce?", "month": "September 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/whole-life-insurance-policy-later-life-divorce-ny/", "cat": "Retirement & Benefits", "id": 111}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "How Courts Handle Alimony When the Paying Spouse Suffers a Health Crisis", "month": "September 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/alimony-when-paying-spouse-health-crisis-ny/", "cat": "Health & Insurance", "id": 112}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Will Divorcing After 50 Force Me to Sell My Long-Term Business Interests?", "month": "September 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/divorcing-after-50-sell-business-interests-ny/", "cat": "Business & Family Legacy", "id": 113}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Restructuring an Irrevocable Trust When Beneficiary Spouses Divorce After 60", "month": "October 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/restructuring-irrevocable-trust-divorce-after-60/", "cat": "Business & Family Legacy", "id": 114}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Protecting Your Grown Children's Corporate Succession Rights During Your Grey Divorce", "month": "October 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/protecting-grown-childs-succession-grey-divorce/", "cat": "Business & Family Legacy", "id": 115}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "How Phantom Income from Family Limited Partnerships Impacts Late-Life Alimony", "month": "October 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/how-phantom-income-from-family-limited-partnerships-impacts-late-life/", "cat": "Business & Family Legacy", "id": 116}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Splitting Executive Pensions: What If the Plan Has Already Commenced Payouts?", "month": "October 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/splitting-executive-pensions-commenced-payouts/", "cat": "Retirement & Benefits", "id": 117}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Tracing Commingled Wealth: When Inherited Assets Bought the Westchester Estate", "month": "October 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/tracing-commingled-wealth-when-inherited-assets-bought-the-westchester/", "cat": "Property & Inheritance", "id": 118}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Can a Court Force a 65-Year-Old Founder to Postpone Retirement to Pay Alimony?", "month": "November 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/forced-to-postpone-retirement-founder-alimony/", "cat": "Retirement & Benefits", "id": 119}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Dividing Multiple Luxury Homes: Tax Traps in Swapping Real Estate for Cash Post-50", "month": "November 2026", "url": "https://miller-law.com/divorce-resource-hub/grey-divorce/divorce-tax-traps-homes-vs-cash/", "cat": "Property & Inheritance", "id": 120}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "What Happens to Joint Executive Perks — Country Club, Concierge Medicine — in NY?", "month": "December 2026", "url": "", "cat": "Property & Inheritance", "id": 121}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "How to Fire an Ex-Spouse from a Family-Owned LLC or Corporation Legally", "month": "December 2026", "url": "", "cat": "Business & Family Legacy", "id": 122}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Divorcing a Spouse with Early-Stage Dementia or Cognitive Decline: NY Legal Guardrails", "month": "", "url": "", "cat": "Health & Insurance", "id": 123}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Preventing Your Ex-Spouse's Future Partner from Taking Your Family Legacy", "month": "", "url": "", "cat": "Business & Family Legacy", "id": 124}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Grey Divorce and Adult Children: Late-Stage College Funding and Wedding Disputes", "month": "", "url": "", "cat": "Family, Estate & Mediation", "id": 125}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "How to Evict an Adult Child or In-Law from a Marital Asset During a Pending Divorce", "month": "", "url": "", "cat": "Family, Estate & Mediation", "id": 126}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Revoking Powers of Attorney: Emergency Estate Steps the Moment You Decide to Separate", "month": "", "url": "", "cat": "Family, Estate & Mediation", "id": 127}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Will I Lose My Social Security Derivative Benefits If I Remarry After a Grey Divorce?", "month": "", "url": "", "cat": "Retirement & Benefits", "id": 128}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Mediating Late-Life Property Division When a Spouse Hides Out-of-State Assets", "month": "", "url": "", "cat": "Family, Estate & Mediation", "id": 129}, {"pillar": "5 - Grey Divorce", "type": "Spoke", "title": "Overcoming the 2AM Panic: Why Mediation Protects Older Couples Better Than a Trial", "month": "", "url": "", "cat": "Family, Estate & Mediation", "id": 130}];
+const FEED_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vTq51_gTP5NUmlPZIYBdTLlVZi97s5FH-cExrdr8nRBWJ1Gy_EfLwIE7sOXk57il3U0FjSX0VNy8zBu/pub?gid=397354999&single=true&output=csv"; // published CSV of the "Map Feed" tab
+let DATA=SNAPSHOT,NOTE="";
+const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const idx=m=>{if(!m)return null;const[a,b]=m.split(" ");return (+b)*12+MON.indexOf(a)};
+const cur=new Date().getFullYear()*12+new Date().getMonth();
+const status=d=>{const k=idx(d.month);return k==null?"backlog":(k<cur?"published":"scheduled")};
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let order=[];
+const hubOf=p=>DATA.find(d=>d.pillar===p&&d.type==="Hub");
+const nameOf=p=>hubOf(p)?hubOf(p).title:"Other articles";
+let sel=null;
+const tabs=document.getElementById("tabs"),view=document.getElementById("view");
+function renderTabs(){
+  tabs.innerHTML=order.map(p=>{const it=DATA.filter(d=>d.pillar===p);const n=it.filter(d=>status(d)==="published").length;
+    return `<button data-p="${esc(p)}" aria-pressed="${p===sel}">${esc(nameOf(p))}<small>${n} of ${it.length} published</small></button>`}).join("");
+}
+function wrapFit(text,r,fs,lh,maxLines,cw){
+  const words=text.split(/\s+/);
+  for(let n=1;n<=maxLines;n++){
+    const caps=[];for(let i=0;i<n;i++){const y=Math.abs((i-(n-1)/2)*lh)+lh/2;const ch=2*Math.sqrt(Math.max(r*r-y*y,0))-8;caps.push(Math.max(4,Math.floor(ch/(fs*cw))))}
+    const lines=[];let li=0,cur="",ok=true;
+    for(let w of words){
+      if(li>=n){ok=false;break}
+      while(w.length>caps[li]&&!cur){lines.push(w.slice(0,caps[li]-1)+"-");w=w.slice(caps[li]-1);li++;if(li>=n){ok=false;break}}
+      if(!ok)break;
+      if(!cur)cur=w;else if((cur+" "+w).length<=caps[li])cur+=" "+w;else{lines.push(cur);li++;cur=w;if(li>=n){ok=false;break}}
+    }
+    if(ok&&cur){lines.push(cur);if(lines.length<=n)return lines}
+    if(n===maxLines){ // truncate
+      const out=[];let l=0,c="";
+      for(const w of words){if(l>=n)break;if(!c)c=w;else if((c+" "+w).length<=caps[l])c+=" "+w;else{out.push(c);l++;c=w}}
+      if(l<n&&c)out.push(c);
+      const last=out.length-1;const used=out.join(" ").length,total=text.length;
+      if(used<total){let s=out[last];const cap=caps[Math.min(last,caps.length-1)];if(s.length>cap-1)s=s.slice(0,cap-1);out[last]=s.replace(/[\s,:;-]+$/,"")+"\u2026"}
+      return out.slice(0,n);
+    }
+  }
+}
+function rectWrap(text,cap,maxLines){const out=[];let c="";for(const w of text.split(/\s+/)){if(!c)c=w;else if((c+" "+w).length<=cap)c+=" "+w;else{out.push(c);c=w}}if(c)out.push(c);return out.slice(0,maxLines)}
+function textBlock(lines,x,y,fs,lh,cls,bold){
+  const y0=y-((lines.length-1)*lh)/2;
+  return `<text class="tx ${cls}" font-size="${fs}" ${bold?'font-weight="700"':'font-weight="600"'} text-anchor="middle">${lines.map((l,i)=>`<tspan x="${x}" y="${y0+i*lh+fs*0.35}">${esc(l)}</tspan>`).join("")}</text>`;
+}
+
+let NODES=[];
+function fitFull(title,extra){
+  for(let rx=78;rx<=126;rx+=4){
+    const l=wrapFit(title,rx,15,19,8,0.56);
+    const cut=l[l.length-1].endsWith("\u2026")&&!title.endsWith("\u2026");
+    const need=Math.ceil(l.length*9.5+34+extra);
+    if(!cut&&rx>=need)return{rx,l};
+    if(rx>=126)return{rx:Math.max(rx,need),l};
+  }
+}
+function spokeNode(d,i){
+  const s=status(d),pub=s==="published"&&d.url;
+  const r=SR,lines=wrapFit(d.title,r,11.5,13,5,0.56);
+  const meta=d.month?[s==="published"?"Published":"Scheduled",d.month]:["Not scheduled yet"];if(pub)meta.push("Click to open");
+  const f=fitFull(d.title,(meta.length-1)*16);NODES[i].rx=f.rx;
+  const n=f.l.length,lh=19,top=-(n*lh)/2-6;
+  const body=`<g class="nd"><g class="bub"><circle class="sp ${s}" r="${r}"/><g class="short">${textBlock(lines,0,0,11.5,13,s,false)}</g></g><g class="full" opacity="0">${textBlock(f.l,0,-8,15,lh,s,false)}${meta.map((m,k)=>`<text class="tx ${s}" font-size="12.5" ${pub&&k===meta.length-1?'font-weight="700"':''} text-anchor="middle" y="${(n*lh)/2+8+k*16}">${esc(m)}</text>`).join("")}</g></g>`;
+  return pub?`<a class="spk" data-i="${i}" href="${esc(d.url)}" aria-label="${esc(d.title)}">${body}</a>`:`<g class="spk" data-i="${i}" tabindex="0" role="img" aria-label="${esc(d.title)}">${body}</g>`;
+}
+const SR=58;
+function mind(p){
+  const hub=hubOf(p);
+  const spokes=DATA.filter(d=>d.pillar===p&&d!==hub);
+  NODES=[];
+  const cats=[];spokes.forEach(d=>{let c=cats.find(c=>c.name===d.cat);if(!c){c={name:d.cat,items:[]};cats.push(c)}c.items.push(d)});
+  if(!hub){NODES.push({d:spokes[0],bx:230,by:150,line:null});return `<div class="scroll"><svg id="mm" viewBox="0 0 460 300" style="min-width:0;max-width:460px;margin:0 auto"><g id="spokes">${spokeNode(spokes[0],0)}</g></svg></div>`}
+  const CX=580,CY=580,GAP=0.7,N=spokes.length+GAP*cats.length;
+  const slot=360/N;let a=-90+GAP*slot/2;let lines="";
+  const nodes=[];let k=0;
+  cats.forEach(c=>{
+    const ang=[];
+    c.items.forEach(d=>{const th=a+slot/2;a+=slot;const R=(k++%2)?500:410;ang.push(th);nodes.push({d,th,R,c})});
+    c.mid=(ang[0]+ang[ang.length-1])/2;a+=GAP*slot;
+  });
+  const P=(th,R)=>[CX+R*Math.cos(th*Math.PI/180),CY+R*Math.sin(th*Math.PI/180)];
+  cats.forEach(c=>{const[cx,cy]=P(c.mid,225);lines+=`<line class="ln" x1="${CX}" y1="${CY}" x2="${cx}" y2="${cy}"/>`});
+  nodes.forEach((n,i)=>{const[cx,cy]=P(n.c.mid,225),[sx,sy]=P(n.th,n.R);n.bx=sx;n.by=sy;n.cx=cx;n.cy=cy;lines+=`<line class="ln" id="ln${i}" x1="${cx}" y1="${cy}" x2="${sx}" y2="${sy}"/>`});
+  let sp="";
+  nodes.forEach((n,i)=>{NODES.push({d:n.d,bx:n.bx,by:n.by,cx:n.cx,cy:n.cy});sp+=spokeNode(n.d,i)});
+  let cb="";
+  cats.forEach(c=>{const[x,y]=P(c.mid,225);const l=rectWrap(c.name,15,3);cb+=`<g><rect class="catc" x="${x-76}" y="${y-36}" width="152" height="72" rx="6"/>${textBlock(l,x,y,14,16,"c",true)}</g>`});
+  const hl=wrapFit(hub.title,115,17,21,5,0.6);
+  const hubBody=`<g class="node"><circle class="hubc" cx="${CX}" cy="${CY}" r="115"/>${textBlock(hl,CX,CY,17,21,"w",true)}</g>`;
+  const hubEl=hub.url?`<a href="${esc(hub.url)}">${hubBody}</a>`:hubBody;
+  return `<div class="scroll"><svg id="mm" viewBox="0 0 1160 1160" role="img" aria-label="Mind map for ${esc(hub.title)}">${lines}${cb}${hubEl}<g id="spokes">${sp}</g></svg></div>`;
+}
+// ---- hover: grow only as much as the text needs, ease in/out, nudge neighbours gently
+let raf=null,hov=-1,tPrev=0,intent=null;
+function setupHover(){
+  const svg=document.getElementById("mm");if(!svg)return;
+  const wrap=document.getElementById("spokes");
+  const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  NODES.forEach((n,i)=>{const el=wrap.querySelector(`[data-i="${i}"]`);
+    Object.assign(n,{el,nd:el.querySelector(".nd"),bub:el.querySelector(".bub"),sh:el.querySelector(".short"),fu:el.querySelector(".full"),line:document.getElementById("ln"+i),ox:0,oy:0,s:1,tox:0,toy:0,ts:1});
+    n.nd.setAttribute("transform",`translate(${n.bx},${n.by})`)});
+  function targets(){
+    const h=hov>=0?NODES[hov]:null;
+    NODES.forEach((n,j)=>{n.tox=0;n.toy=0;n.ts=1;
+      if(!h||j===hov)return;
+      const dx=n.bx-h.bx,dy=n.by-h.by,dist=Math.hypot(dx,dy)||1;
+      const need=h.rx+SR+10;let push=Math.max(0,need-dist);
+      if(dist<need+90)push+=(need+90-dist)*0.06;
+      n.tox=dx/dist*push;n.toy=dy/dist*push});
+    if(h)h.ts=h.rx/SR;
+    go();
+  }
+  function frame(now){
+    const dt=Math.min(64,now-(tPrev||now));tPrev=now;
+    const k=calm?1:1-Math.exp(-dt/130); // smooth, time-based easing
+    let busy=false;
+    NODES.forEach(n=>{
+      const dox=n.tox-n.ox,doy=n.toy-n.oy,ds=n.ts-n.s;
+      if(Math.abs(dox)>0.08||Math.abs(doy)>0.08||Math.abs(ds)>0.002){n.ox+=dox*k;n.oy+=doy*k;n.s+=ds*k;busy=true}else{n.ox=n.tox;n.oy=n.toy;n.s=n.ts}
+      const x=n.bx+n.ox,y=n.by+n.oy,g=(n.rx/SR-1)||1,f=(n.s-1)/g;
+      n.nd.setAttribute("transform",`translate(${x.toFixed(2)},${y.toFixed(2)})`);
+      n.bub.setAttribute("transform",`scale(${n.s.toFixed(4)})`);
+      n.sh.setAttribute("opacity",Math.max(0,1-f*2.2).toFixed(2));
+      n.fu.setAttribute("opacity",Math.max(0,(f-0.45)/0.55).toFixed(2));
+      if(n.line){n.line.setAttribute("x2",x);n.line.setAttribute("y2",y)}
+    });
+    if(busy)raf=requestAnimationFrame(frame);else{raf=null;tPrev=0}
+  }
+  function go(){if(!raf){tPrev=0;raf=requestAnimationFrame(frame)}}
+  function setHover(i){
+    if(i===hov)return;hov=i;
+    if(i>=0)wrap.appendChild(NODES[i].el); // bring to front
+    targets();
+  }
+  function want(i,delay){
+    clearTimeout(intent);
+    if(i===hov)return;
+    if(calm||delay===0)setHover(i);else intent=setTimeout(()=>setHover(i),delay);
+  }
+  function pt(e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse())}
+  svg.addEventListener("mousemove",e=>{
+    const p=pt(e);
+    if(hov>=0){const h=NODES[hov];if(Math.hypot(p.x-h.bx,p.y-h.by)<=h.rx*Math.min(1,h.s/(h.rx/SR))+SR*0.1+4&&h.s>1.02){clearTimeout(intent);return}}
+    let best=-1,bd=1e9;
+    NODES.forEach((n,i)=>{const d=Math.hypot(p.x-(n.bx+n.ox),p.y-(n.by+n.oy));if(d<=SR+2&&d<bd){bd=d;best=i}});
+    want(best,best>=0?82:120);
+  });
+  svg.addEventListener("mouseleave",()=>want(-1,90));
+  svg.addEventListener("focusin",e=>{const el=e.target.closest(".spk");if(el)want(+el.dataset.i,0)});
+  svg.addEventListener("focusout",()=>want(-1,0));
+}
+function fli(d){const s=status(d),pub=s==="published";
+  const t=pub&&d.url?`<a href="${esc(d.url)}">${esc(d.title)}</a>`:esc(d.title);
+  return `<li class="${s}"><span class="t">${t}${pub&&!d.url?' <span class="nolink">no link in sheet</span>':""}</span><span class="m">${esc(d.month||"\u2013")}</span></li>`}
+function render(){
+  renderTabs();
+  const items=DATA.filter(d=>d.pillar===sel),hub=hubOf(sel);
+  const c={published:0,scheduled:0,backlog:0};items.forEach(d=>c[status(d)]++);
+  const cats=[];items.filter(d=>d!==hub).forEach(d=>{let g=cats.find(g=>g.name===d.cat);if(!g){g={name:d.cat,items:[]};cats.push(g)}g.items.push(d)});
+  const list=(hub?`<h3 class="hubh">Hub</h3><ul>${fli(hub)}</ul>`:"")+cats.map(g=>`<h3>${g.name?esc(g.name):"Articles"} <span>(${g.items.length})</span></h3><ul>${g.items.map(fli).join("")}</ul>`).join("");
+  view.innerHTML=`<div class="legend"><span><i style="background:var(--hub);border-color:var(--ring)"></i>Hub</span><span><i style="background:var(--cat);border-color:var(--catedge);border-radius:3px"></i>Topic category</span><span><i style="background:var(--pubfill);border-color:var(--pubedge)"></i>Published</span><span><i style="background:var(--schedfill);border-color:var(--pubedge);border-style:dashed"></i>Scheduled</span><span><i style="background:var(--card);border-color:var(--line)"></i>Not scheduled yet</span></div>
+  ${NOTE?`<p class="sub" style="color:var(--link);font-weight:600">${NOTE}</p>`:""}<p class="sub">${c.published} published · ${c.scheduled} scheduled · ${c.backlog} not scheduled yet · ${items.length} total</p>
+  ${mind(sel)}
+  <details><summary>See full list of titles (${items.length})</summary><div class="fl">${list}</div></details>`;
+  hov=-1;raf=null;setupHover();
+  const sc=view.querySelector(".scroll");if(sc)sc.scrollLeft=(sc.scrollWidth-sc.clientWidth)/2;
+}
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;sel=b.dataset.p;render();window.scrollTo({top:0})});
+
+function parseCSV(text){
+  const rows=[];let row=[],f="",q=false;
+  for(let i=0;i<text.length;i++){const c=text[i];
+    if(q){if(c==='"'){if(text[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c==='"')q=true;
+    else if(c===","){row.push(f);f=""}
+    else if(c==="\n"){row.push(f);rows.push(row);row=[];f=""}
+    else if(c!=="\r")f+=c;
+  }
+  if(f!==""||row.length){row.push(f);rows.push(row)}
+  return rows;
+}
+function fixUrl(u){
+  u=(u||"").trim();if(!u)return"";
+  if(!/^https?:\/\//i.test(u))u="https://"+u;
+  return u.replace(/(\/divorce-resource-hub\/[^/]+\/)divorce-resource-hub\/[^/]+\/?$/,"$1");
+}
+function fromRows(rows){
+  const h=rows[0].map(x=>x.trim().toLowerCase());
+  const ix=k=>h.indexOf(k);
+  const iP=ix("pillar"),iT=ix("type"),iN=ix("title"),iM=ix("publish month"),iU=ix("url"),iC=ix("category");
+  if(iP<0||iN<0)throw new Error("feed columns");
+  const out=[];
+  rows.slice(1).forEach(r=>{const title=(r[iN]||"").trim();if(!title)return;
+    const type=(r[iT]||"").trim();
+    out.push({pillar:(r[iP]||"").trim()||"Other",type,title,month:(r[iM]||"").trim(),url:fixUrl(r[iU]),
+      cat:(r[iC]||"").trim()||(type==="Spoke"?"Uncategorized":"")});
+  });
+  return out;
+}
+function init(){
+  order=[...new Set(DATA.map(d=>d.pillar))].sort((a,b)=>(a==="Other")-(b==="Other")||a.localeCompare(b));
+  sel=order[0];
+  DATA.forEach(d=>{d.url=fixUrl(d.url)});
+  render();
+}
+async function boot(){
+  view.innerHTML='<p class="sub">Loading\u2026</p>';
+  if(FEED_URL&&!FEED_URL.startsWith("__")){
+    try{
+      const r=await fetch(FEED_URL,{cache:"no-store"});
+      if(!r.ok)throw new Error("http "+r.status);
+      const d=fromRows(parseCSV(await r.text()));
+      if(d.length<20)throw new Error("short feed");
+      DATA=d;
+    }catch(e){DATA=SNAPSHOT;NOTE="Couldn't reach the live sheet, so this is the last saved copy."}
+  }
+  init();
+}
+boot();
+</script>
+</body>
+</html>
