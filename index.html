@@ -40,7 +40,7 @@ svg{display:block;width:100%;min-width:900px;height:auto;overflow:visible}
 .tx.scheduled{fill:var(--ink)}
 .tx.backlog{fill:var(--ink2)}
 a .sp{cursor:pointer;transition:filter .15s}
-a.spk:hover .sp{filter:brightness(1.1)} 
+a.spk:hover .sp{filter:brightness(1.1)}
 a:hover .hubc{filter:brightness(1.25)}
 details{margin-top:22px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 summary{cursor:pointer;padding:12px 14px;font-weight:700}
@@ -58,6 +58,11 @@ summary{cursor:pointer;padding:12px 14px;font-weight:700}
 .fl a:hover{text-decoration:underline}
 .fl .m{font-size:13px;color:var(--ink2);white-space:nowrap}
 .nolink{font-size:12px;font-style:italic;color:var(--ink2)}
+.how{margin:0 0 18px}
+.how .hb{padding:0 16px 14px}
+.how h2{font-size:14px;margin:12px 0 4px}
+.how ul{margin:0;padding-left:20px}
+.how li{margin:4px 0;font-size:15px}
 footer{color:var(--ink2);font-size:13px;margin-top:26px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -66,6 +71,23 @@ footer{color:var(--ink2);font-size:13px;margin-top:26px}
 <main>
 <h1>Miller Law Group: Content Mind Map</h1>
 <p class="lede">Pick a hub to see its topic categories and the articles under each. Pink circles are published and open the live page. Hover over any circle to enlarge it and read the full title.</p>
+<details class="how" open><summary>How to use this page</summary><div class="hb">
+<h2>Using the map</h2>
+<ul>
+<li>Pick the hub your article belongs to. Your brief tells you which one.</li>
+<li>Pink articles are published. Click one to open the live page and copy its link.</li>
+<li>Only link to pink articles. Dashed and gray ones are planned and are not live yet.</li>
+<li>Hover over a circle to read the full title, or open "See full list of titles" at the bottom.</li>
+</ul>
+<h2>How hub and spoke content works</h2>
+<ul>
+<li>Every article is a spoke that belongs to a hub. Always link back up to the hub page.</li>
+<li>Link to related sibling articles under the same hub when it helps the reader.</li>
+<li>Every article on this map is a planned topic of its own. Don't cover another article's topic in depth. Give the short version and move on, so the articles don't compete with each other.</li>
+<li>Leave room to interlink later. Write the mention so a link can be added once the other article is live, such as a short phrase or sentence that stands on its own.</li>
+<li>Don't name an article that isn't live yet, or say another article covers a topic more fully until it does.</li>
+</ul>
+</div></details>
 <div class="tabs" id="tabs"></div>
 <div id="view"></div>
 <footer>Source: Miller Law Group Content Planning sheet, TA Web Content Planning tab. Published means a Publish Month before the current month. Links come from the sheet's URL column. Topic categories come from the Category column.</footer>
