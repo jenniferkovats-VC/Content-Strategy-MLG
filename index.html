@@ -40,7 +40,8 @@ svg{display:block;width:100%;min-width:900px;height:auto;overflow:visible}
 .tx.scheduled{fill:var(--ink)}
 .tx.backlog{fill:var(--ink2)}
 a .sp{cursor:pointer;transition:filter .15s}
-a.spk:hover .sp{filter:brightness(1.1)}
+a.spk:hover .sp{filter:brightness(1.1)} 
+a:hover .hubc{filter:brightness(1.25)}
 details{margin-top:22px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 summary{cursor:pointer;padding:12px 14px;font-weight:700}
 .fl{padding:0 14px 14px}
@@ -157,7 +158,7 @@ function mind(p){
   let cb="";
   cats.forEach(c=>{const[x,y]=P(c.mid,225);const l=rectWrap(c.name,15,3);cb+=`<g><rect class="catc" x="${x-76}" y="${y-36}" width="152" height="72" rx="6"/>${textBlock(l,x,y,14,16,"c",true)}</g>`});
   const hl=wrapFit(hub.title,115,17,21,5,0.6);
-  const hubBody=`<g class="node"><circle class="hubc" cx="${CX}" cy="${CY}" r="115"/>${textBlock(hl,CX,CY,17,21,"w",true)}</g>`;
+  const hubBody=`<g class="node"><circle class="hubc" cx="${CX}" cy="${CY}" r="115"/>${textBlock(hl,CX,CY-(hub.url?14:0),17,21,"w",true)}${hub.url?`<text class="tx w" font-size="13" font-weight="600" text-anchor="middle" x="${CX}" y="${CY-14+(hl.length*21)/2+20}" opacity="0.9">Click to open</text>`:""}</g>`;
   const hubEl=hub.url?`<a href="${esc(hub.url)}">${hubBody}</a>`:hubBody;
   return `<div class="scroll"><svg id="mm" viewBox="0 0 1160 1160" role="img" aria-label="Mind map for ${esc(hub.title)}">${lines}${cb}${hubEl}<g id="spokes">${sp}</g></svg></div>`;
 }
